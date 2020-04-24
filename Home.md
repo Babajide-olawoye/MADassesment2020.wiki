@@ -5,7 +5,7 @@ You can navigate to the other pages by click the link on the header
 There is a flashlight method in my home page
 Their are youtube videos of anime shows you can watch on the recommended and character page
 
-These are the images I listed
+These are the images I used in my project: 
 [Meliodas](https://github.com/Babajide-olawoye/MADassesment2020/blob/master/src/assets/PICS/7sins.jpg)
 [Deku](https://github.com/Babajide-olawoye/MADassesment2020/blob/master/src/assets/PICS/Deku.jpg)
 [HerAcademia](https://github.com/Babajide-olawoye/MADassesment2020/blob/master/src/assets/PICS/HerAcademia.jpg)
